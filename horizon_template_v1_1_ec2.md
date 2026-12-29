@@ -12,7 +12,7 @@
 ## 1. Data Summary
 - **Purpose:** The datasets described are directly aligned with the EC2 project objectives: simulation of democratic processes, evaluation of voting mechanisms (including quantum and quadratic voting), and integration of classical and synthetic data to enhance collective decision-making.
 - **Types of Data:** 
-  - Real-world data from pilot studies.
+  - Real-world data from the Aarhus voting pilot.
   - Synthetic data generated via LLMs.
   - Agent-based simulation outputs.
   - Quantum simulation data.
@@ -22,7 +22,7 @@
   - Documentation and metadata: Markdown, PDF.
 - **Expected Data Size:** Estimated to range across datasets from 200 MB to 10 GB, totaling less than 1TB across the project lifecycle.
 - **Generation and Reuse:** 
-  - Real-world data collected in Aarhus and Basel.
+  - Real-world data collected in Aarhus.
   - Synthetic data generated using LLMs (Llama 3.3 instruct-tuned model in 70B size).
   - Simulation outputs from internal computational models (agent-based and quantum).
 - **Usefulness:** The data supports computational research in political science, quantum social choice, and civic technology. Data may be reused by researchers in CSS, governance, and AI ethics.
