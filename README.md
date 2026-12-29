@@ -1,38 +1,41 @@
-# EC2 Data Management Plan
-
 # EuropeanCity² (EC2) Data Management Plan
 
-This repository contains the living Data Management Plan (DMP) and structured data specifications for the Horizon Europe project **EuropeanCity² (EC2)**. The project explores new computational methods for democratic innovation, including agent-based and quantum voting simulations, grounded in the FAIR data principles.
-
-## 📁 Repository Structure
-
-```
-.
-├── README.md                       # This file
-├── data-specification             # Structured metadata for EC2 datasets
-│   ├── README.md                  # Metadata schema and usage overview
-│   ├── data-access-control.csv    # Who has access to which data
-│   ├── data-archiving.csv         # Where and how datasets are archived
-│   ├── data-collections.csv       # List and properties of datasets
-│   ├── data-event-log.csv         # Log of data-related project events
-│   ├── data-provenance.csv        # Legal basis, source, and generation context
-│   ├── data-systems.csv           # Infrastructure used for storage and compute
-│   ├── data_set-format_provenance
-│   │   ├── <dataset>_format.md       # Format specification per dataset
-│   │   └── <dataset>_provenance.md   # Provenance file per dataset
-│   └── org-data-access-control.csv # Inter-organizational sharing records
-└── horizon_template_v1_ec2.md    # Formal DMP document
-```
+This repository contains the living Data Management Plan (DMP), dataset specifications, and submitted DMP for **EuropeanCity² (EC2)**. This Horizon Europe project explores computational methods for democratic innovation, including agent-based and quantum voting simulations. The DMP describes how the project applies the FAIR data principles.
 
 ## 📄 Key Files
 
-- **`horizon_template_v1_ec2.md`** — The current Horizon Europe-compliant Data Management Plan.
-- **`data-specification/`** — All metadata about EC2 datasets, access, provenance, and infrastructure.
-- **`data_set-format_provenance/`** — Per-dataset format and provenance documentation in markdown.
+- [Living DMP (template v1.1)](horizon_template_v1_1_ec2.md) describes the project's current data management practices.
+- [Dataset inventory](data-specification/data-collections.csv) lists the datasets, file formats, access classifications, storage locations, and contacts.
+- [Data specification guide](data-specification/README.md) explains the metadata tables and their roles. Each dataset has [format and provenance files](data-specification/data_set-format_provenance/).
+- [Submitted DMP (D1.2, PDF)](output/EC2%20D1.2%20Data%20Management%20Plan%2010.52.27%E2%80%AFAM.pdf) preserves the version submitted on 30 June 2025.
+
+## 📁 Repository Structure
+
+```text
+.
+├── .gitignore
+├── README.md                          # Repository overview
+├── horizon_template_v1_1_ec2.md       # Living DMP, template v1.1
+├── data-specification/
+│   ├── .gitignore
+│   ├── README.md                      # Guide to the metadata tables
+│   ├── data-access-control.csv        # Dataset access permissions
+│   ├── data-archiving.csv             # Archiving plans
+│   ├── data-collections.csv           # Dataset inventory
+│   ├── data-event-log.csv             # Data management events
+│   ├── data-provenance.csv            # Sources, collection methods, and legal basis
+│   ├── data-systems.csv               # Storage and computing infrastructure
+│   ├── data_set-format_provenance/
+│   │   ├── <dataset>_format.md        # File formats for each dataset
+│   │   └── <dataset>_provenance.md    # Provenance for each dataset
+│   └── org-data-access-control.csv    # Data sharing between organizations
+└── output/                            # Submitted deliverables
+    └── EC2 D1.2 Data Management Plan 10.52.27 AM.pdf
+```
 
 ## 🔁 Versioning
 
-This repository is version-controlled using Git. Formal DMP versions are tagged (e.g. `v1.0`, `v1.1`) and linked to publication milestones in the project.
+Git tracks changes to the living DMP and dataset specifications. The version table in the Markdown template records publication dates and revisions. The PDF in `output/` remains unchanged as a historical record.
 
 ## 📜 License
 
